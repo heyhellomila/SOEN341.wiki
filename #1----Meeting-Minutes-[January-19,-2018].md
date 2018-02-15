@@ -7,10 +7,10 @@ Yazan	Odeh, Patrick Pin, Mila Roisin, Debashish	Saha
 Member(s) Absent: Michelle Choi
 
 ***NEXT MEETING
-Goal #1: Set up Slack workspace. [Done]
-Goal #2: Email all team members with contact info [Done]
-Goal #3: Consult Team Member's availabilities for weekly meetings. [Done]
-Goal #4: Each team member must set up github account and do pull request.[Done]
+* Goal #1: Set up Slack workspace. [Done]
+* Goal #2: Email all team members with contact info [Done]
+* Goal #3: Consult Team Member's availabilities for weekly meetings. [Done]
+* Goal #4: Each team member must set up github account and do pull request.[Done]
 
 - Introduction and greetings to new team members.
 - Setting up github repo for members who do not have one.
