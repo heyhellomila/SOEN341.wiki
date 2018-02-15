@@ -1,4 +1,5 @@
 Team Meeting #2 (Brainstorm and Consultation with TA)
+
 Date: 26 January 2018
 
 Member(s) Present: Paul	Micu, Landry Signi, Muhammad Bilal Nasir
