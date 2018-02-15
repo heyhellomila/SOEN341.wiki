@@ -12,6 +12,8 @@ Member(s) Absent: Michelle Choi
 * Goal #3: Consult Team Member's availabilities for weekly meetings. [Done]
 * Goal #4: Each team member must set up github account and do pull request.[Done]
 
+***
+
 - Introduction and greetings to new team members.
 - Setting up github repo for members who do not have one.
 - Discussed using Slack as main communication medium between members.
