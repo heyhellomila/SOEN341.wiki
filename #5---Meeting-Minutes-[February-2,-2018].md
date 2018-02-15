@@ -4,6 +4,7 @@ Date: February 2, 2018
 
 Member(s) Present: Paul	Micu, Landry Signi, Muhammad Bilal Nasir
 Yazan Odeh, Patrick Pin, Mila Roisin, Michelle Choi
+
 Member(s) Absent:  Debashish Saha (due to external factors - Interview, was given rundown before and will be updated after meeting.)
 
 
