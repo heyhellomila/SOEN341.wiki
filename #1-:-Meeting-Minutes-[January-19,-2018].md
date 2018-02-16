@@ -1,8 +1,9 @@
-Team Meeting #1 (Introduction to SOEN 341 Project)
-Date: 19 January 2018
+# Team Meeting #1 (Introduction to SOEN 341 Project)
+
+_Date: 19 January 2018_
 
 Member(s) Present: Paul	Micu, Landry Signi, Muhammad Bilal Nasir
-Yazan	Odeh, Patrick Pin, Mila Roisin, Debashish	Saha
+Yazan Odeh, Patrick Pin, Mila Roisin, DebashishSaha
 
 Member(s) Absent: Michelle Choi
 
