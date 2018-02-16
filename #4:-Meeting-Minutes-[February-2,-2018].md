@@ -1,14 +1,14 @@
-Team Meeting #4 (TA/Client Consultation)
+# Team Meeting #4 (TA/Client Consultation)
 
-Date: February 2, 2018
+## Date: February 2, 2018
 
-Member(s) Present: Paul	Micu, Landry Signi, Muhammad Bilal Nasir
+**Member(s) Present:** Paul	Micu, Landry Signi, Muhammad Bilal Nasir
 Yazan Odeh, Patrick Pin, Mila Roisin, Michelle Choi
 
-Member(s) Absent:  Debashish Saha (due to external factors - Interview, was given rundown before and will be updated after meeting.)
+**Member(s) Absent:**  Debashish Saha (due to external factors - Interview, was given rundown before and will be updated after meeting.)
 
 
-Tasks to be completed per consultation with the Client:
+### Tasks to be completed per consultation with the Client:
 
 - Break minutes into separate files on Wiki page
 - README clean up and include description of overall project.
