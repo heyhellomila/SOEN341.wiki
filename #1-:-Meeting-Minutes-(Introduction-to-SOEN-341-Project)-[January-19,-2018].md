@@ -1,4 +1,4 @@
-# Team Meeting #1 (Introduction to SOEN 341 Project)
+## Team Meeting #1
 
 _Date: 19 January 2018_
 
