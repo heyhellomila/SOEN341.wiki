@@ -36,12 +36,19 @@ Yazan Odeh, Patrick Pin, Mila Roisin, Michelle Choi, Debashish Saha
 **TEAM TASK ASSIGNMENTS:**
 
 Michelle - Top Questions Tag System, Logo Design
+
 Mila - Footer, Adding Questions
+
 Patrick - Body, Scrolling Up button
+
 Paul - Q/A page
-Bilal - Registration Account Paghe
+
+Bilal - Registration Account Page
+
 Landry - Privacy/Contact Us Form
+
 Yazan - Header, Login page, search engine
+
 Deba - Login page, search engine
 
 Debate: Post vs. Questions - Posts!
