@@ -14,9 +14,14 @@
 * User stories (descriptions) for our commits were shown as per grading guidelines. 
 **!!! However, teammates are required to assign points on user stories.**
 
-* Task breakdown and team member assignments were displayed to client on the github interface.
+* Task breakdown and team member assignments were displayed to the client on the GitHub interface.
 
 * TA requests that despite us being early, we enter the classroom at our expected meeting time and cut in the other team's meeting, or else the other team will take more time and will cut into our consultation time.
+
+* TravisCI Implementation is ready for checking in, except error with Ruby file type and our code is written in PHP.
+Rake file is missing, the team is unaware on how to fix this error.
+
+* Client asks that we show and not explain the feature at our next consultation to save time. He comments on how our team has fallen prone to a common programming issue where everything is assembled in our head, but not shown.  
 
 ### NEXT MEETING
 
@@ -24,3 +29,6 @@
 
 **[2]** Each commit comment must be peer-reviewed by at least another member of the team. Do not blindly accept pull requests without leaving a commit description on the pull request.
 
+**[3]** Make sure anything we commit to the repo has a description and properly referenced to what issue the commit is solving.
+
+_Meeting adjourned_
