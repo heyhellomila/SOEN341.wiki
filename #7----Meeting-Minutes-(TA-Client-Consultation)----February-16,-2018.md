@@ -18,8 +18,9 @@
 
 * TA requests that despite us being early, we enter the classroom at our expected meeting time and cut in the other team's meeting, or else the other team will take more time and will cut into our consultation time.
 
-NEXT MEETING
+### NEXT MEETING
 
 **[1]** Team members must assign points to their user stories on GitHub.
+
 **[2]** Each commit comment must be peer-reviewed by at least another member of the team. Do not blindly accept pull requests without leaving a commit description on the pull request.
 
