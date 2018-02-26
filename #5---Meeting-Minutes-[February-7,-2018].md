@@ -8,6 +8,7 @@ Task:
 Revision check for file sent by Paul for SQL workbench by team members
 
 Break minutes into separate files: Mila
+
 1.Fix the sign up page types and size inconsistencies
 Modify descriptions on issues, describe what needs to be done 
 
@@ -42,11 +43,11 @@ Add new post/question to database (Mila) - since footer page
 
 Database tutorial by SQL
 
-Things in purple in constant
+**Things in purple in constant**
 
 DO NOT TOUCH, everything in folder --> ACTION folder, file name finish with action
 every php file must include that one line
 
-**clearString
+****clearString**
 
 Meeting Adjourned!
