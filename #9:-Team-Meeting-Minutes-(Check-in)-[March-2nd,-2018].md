@@ -1,6 +1,7 @@
-Team Meeting #9 - Check-In
+**Team Meeting #9 - Check-In**
 
-Date: 26 February 2018
+Date: 2nd March 2018
+
 _Meeting held in person_
 
 Member(s) Present: Paul Micu, Landry Signi, Muhammad Bilal Nasir, Yazan Odeh, Patrick Pin, Mila Roisin, Debashish Saha, Michelle Choi
