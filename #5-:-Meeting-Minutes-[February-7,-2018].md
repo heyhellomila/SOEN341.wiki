@@ -1,5 +1,7 @@
 Minutes: 
+
 README clean up, include description, milestones
+
 Team Lead: Paul Micu
 
 Yazan, Paul, Bilal, Mila, Michelle, Patrick, (Landry, Deba missed due to class, was given rundown before and will be updated after meeting).
