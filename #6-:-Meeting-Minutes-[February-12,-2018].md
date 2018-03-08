@@ -2,6 +2,7 @@
 ## Date: February 12, 2018 at 2 PM
 
 _Virtual Meeting over Discord._
+
 **Member(s) Present:** Paul Micu, Muhammad Bilal Nasir, Patrick Pin, Mila Roisin, Michelle Choi
 
 **Member(s) Absent: **Yazan Odeh, Landry Signi
