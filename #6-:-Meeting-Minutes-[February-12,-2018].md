@@ -5,7 +5,7 @@ _Virtual Meeting over Discord._
 
 **Member(s) Present:** Paul Micu, Muhammad Bilal Nasir, Patrick Pin, Mila Roisin, Michelle Choi
 
-**Member(s) Absent: **Yazan Odeh, Landry Signi
+**Member(s) Absent:** Yazan Odeh, Landry Signi
 
 Grading Scheme for Spring #2 is of the following:
 
