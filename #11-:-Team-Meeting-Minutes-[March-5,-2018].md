@@ -9,7 +9,7 @@ _Meeting held over Discord._
 **Member(s) Absent:** Landry Signi, Muhammad Bilal Nasir, Yazan Odeh
 
 * Check-in commenced - meeting reminder was sent out via Slack. 
-* **Not all members are present.**
+* _**Not all members are present.**_
 * Assigned tasks must be completed by _Wednesday night._
 * Reminder that all team members must assign a story point level on their tasks via the label function on the Github Repo.
 * Patrick is assigned the task for burndown chart. However, the team is uncertain of how to present a burndown chart. Michelle mentions that GitHub offers a function that automatically generates a chart. Will get clarification.
