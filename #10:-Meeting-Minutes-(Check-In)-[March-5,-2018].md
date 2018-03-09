@@ -4,7 +4,7 @@
 
 _Meeting held over Discord._
 
-**Member(s) Present: **Paul Micu, Patrick Pin, Mila Roisin, Michelle Choi, Debashish Saha
+**Member(s) Present:** Paul Micu, Patrick Pin, Mila Roisin, Michelle Choi, Debashish Saha
 
 **Member(s) Absent:** Landry Signi, Muhammad Bilal Nasir, Yazan Odeh
 
