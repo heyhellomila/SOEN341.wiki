@@ -11,6 +11,7 @@
 * Mila is having complications with TravisCI unable to find the files, even though the latest pull requested was accepted. The TravisCI file is reading the files in Ruby, failure to initialize the file in PHP. Paul offered to help on fixing the error.
 * Documentations will be completed by Thursday night, with minutes and story point labels assigned to each tasks listed on GitHub.
 * Michelle is working on coding framework and will be uploading the acceptance tests on an excel file.
+* Members are reminded to peer review and comment each commit on the repo (at least 5).
 
 _Meeting adjourned._
 
