@@ -9,8 +9,8 @@
 * Bilal confirmed that he is unable to attend the meeting today, Yazan will participate in the meeting at later time. Deba and Landry are MIA.
 * Patrick is working on generating a burndown chart and architecture grid.
 * Mila is having complications with TravisCI unable to find the files, even though the latest pull requested was accepted. The TravisCI file is reading the files in Ruby, failure to initialize the file in PHP. Paul offered to help on fixing the error.
-* Documentations will be completed by Tuesday night, with minutes and story point labels assigned to each tasks listed on GitHub.
-* Michelle is working on coding framework aand will be uploading the acceptance tests on an excel file.
+* Documentations will be completed by THursday night, with minutes and story point labels assigned to each tasks listed on GitHub.
+* Michelle is working on coding framework and will be uploading the acceptance tests on an excel file.
 
 _Meeting adjourned._
 
