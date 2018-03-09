@@ -1,6 +1,6 @@
-# Meeting Minutes (Troubleshooting)
+**# Meeting Minutes**
 
-Date: March 2nd, 2018
+**Date: March 5, 2018**
 
 _Meeting held over Discord._
 
