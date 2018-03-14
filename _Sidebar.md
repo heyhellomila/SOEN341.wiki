@@ -2,4 +2,4 @@ Overview
 
 [[Home]]
 
-*** Sprint 4**
+**Spring 4**
