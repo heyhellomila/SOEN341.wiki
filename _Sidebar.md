@@ -21,5 +21,9 @@
 
 * [#10: Meeting Minutes (TA Client Consultation) [March 3, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2310:-Meeting-Minutes-(TA-Client-Consultation)-%5BMarch-3,-2018%5D)
 
+* [#11 : Team Meeting Minutes [March 5, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2311-:-Team-Meeting-Minutes-%5BMarch-5,-2018%5D)
+
+* [#12 : Team Meeting Minutes (Trouble Shooting) [March 7, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2312-:-Team-Meeting-Minutes-(Trouble-Shooting)-%5BMarch-7,-2018%5D)
+
 ### Sprint 4
 * [#14 - Meeting Minutes [March 12th 2018]](https://github.com/milaroisin/SOEN341/wiki/Team-Meeting-Minutes-%5BMarch-12,-2018%5D)
