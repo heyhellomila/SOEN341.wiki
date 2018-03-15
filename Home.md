@@ -1,4 +1,4 @@
-
+SOEN 341 - SOFTWARE PROCESS
 Winter 2018 - Prof. Weiyi Shang
 
 ***
