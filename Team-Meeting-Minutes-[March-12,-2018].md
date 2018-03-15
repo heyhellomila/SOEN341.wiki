@@ -2,7 +2,7 @@
 
 _Virtual meeting held over Discord_
 
-**Member(s) Present:** Paul Micu, Michelle Choi, Muhammad Bilal Nasir Yazan Odeh, Patrick Pin, Mila Roisin, DebashishSaha
+**Member(s) Present:** Paul Micu, Michelle Choi, Muhammad Bilal Nasir Yazan Odeh, Patrick Pin, Mila Roisin, Debashish Saha
 
 **Member(s) Absent:** Landry Signi
 
@@ -24,7 +24,7 @@ _Virtual meeting held over Discord_
 * _Acceptance Tests_: Test results must be in image format and placed in the Tests directory and executed throughout for each commit.
 
 
-Tasks breakdown:
+**Tasks breakdown:**
 
 Mila - Minutes, TravisCI integration
 Deba - FB integration and G+ removal from website
