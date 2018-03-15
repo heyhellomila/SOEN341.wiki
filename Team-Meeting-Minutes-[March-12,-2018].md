@@ -27,8 +27,11 @@ _Virtual meeting held over Discord_
 **Tasks breakdown:**
 
 Mila - Minutes, TravisCI integration
+
 Deba - FB integration and G+ removal from website
+
 Michelle - Reset system, P/W, database syncing
+
 Landry - Contact Us form, favorite button integration on best answer.
 
 **Next meeting will be on Wednesday at 11:30 am.**
