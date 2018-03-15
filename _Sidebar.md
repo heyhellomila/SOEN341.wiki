@@ -15,5 +15,11 @@
 
 ### Sprint 3
 
+* [#8 : Team Meeting Minutes [February 26, 2018]](https://github.com/milaroisin/SOEN341/wiki/%238--:-Team-Meeting-Minutes-%5BFebruary-26,-2018%5D)
+
+* [#9: Team Meeting Minutes (Check in) [March 1, 2018]](https://github.com/milaroisin/SOEN341/wiki/%239:-Team-Meeting-Minutes-(Check-in)-%5BMarch-1,-2018%5D)
+
+* [#10: Meeting Minutes (TA Client Consultation) [March 3, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2310:-Meeting-Minutes-(TA-Client-Consultation)-%5BMarch-3,-2018%5D)
+
 ### Sprint 4
 * [#14 - Meeting Minutes [March 12th 2018]](https://github.com/milaroisin/SOEN341/wiki/Team-Meeting-Minutes-%5BMarch-12,-2018%5D)
