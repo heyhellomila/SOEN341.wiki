@@ -8,6 +8,10 @@
 * [#3.5: Mini Meeting Minutes [Troubleshooting in Setup Environment]](https://github.com/milaroisin/SOEN341/wiki/%233.5:-Mini-Meeting-Minutes-%5BTroubleshooting-in-Setup-Environment%5D)
 
 ### Sprint 2
+* [#4: Meeting Minutes [February 2, 2018]](https://github.com/milaroisin/SOEN341/wiki/%234:-Meeting-Minutes-%5BFebruary-2,-2018%5D)
+* [#5 : Meeting Minutes [February 7, 2018]](https://github.com/milaroisin/SOEN341/wiki/%235-:-Meeting-Minutes-%5BFebruary-7,-2018%5D)
+* [#6 : Meeting Minutes [February 12, 2018]](https://github.com/milaroisin/SOEN341/wiki/%236-:-Meeting-Minutes-%5BFebruary-12,-2018%5D)
+* [#7 : Team Meeting Minutes (TA Client Consultation) [February 16, 2018]](https://github.com/milaroisin/SOEN341/wiki/%237---:-Team-Meeting-Minutes-(TA-Client-Consultation)-%5BFebruary-16,-2018%5D)
 
 ### Sprint 3
 
