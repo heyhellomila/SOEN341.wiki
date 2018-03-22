@@ -22,6 +22,6 @@
 * [#12 : Meeting Minutes (Trouble Shooting) [March 7, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2312-:-Team-Meeting-Minutes-(Trouble-Shooting)-%5BMarch-7,-2018%5D)
 
 ### Sprint 4
-* [#14 - Meeting Minutes [March 12th 2018]](https://github.com/milaroisin/SOEN341/wiki/Team-Meeting-Minutes-%5BMarch-12,-2018%5D)
+* [#13 - Meeting Minutes [March 12th 2018]](https://github.com/milaroisin/SOEN341/wiki/Team-Meeting-Minutes-%5BMarch-12,-2018%5D)
 
-* [#16 - Meeting Minutes [March 19th, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2316:-Meeting-Minutes-%5BMarch-19,-2018%5D)
+* [#15 - Meeting Minutes [March 19th, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2316:-Meeting-Minutes-%5BMarch-19,-2018%5D)
