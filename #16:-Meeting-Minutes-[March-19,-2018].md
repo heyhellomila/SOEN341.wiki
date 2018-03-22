@@ -19,6 +19,6 @@ _Meeting held over Discord_
 **MAIN GOAL:**
 
 - Every member must clean and quality check their code style.
-- Next meeting will be on Wednesday at 10:00 AM, after class to continue working on bud issues. 
+- Next meeting will be on Wednesday at 10:00 AM, after class to continue working on bug issues. 
 Time will be set aside until 4 pm. 
 - Promise of timbits for Team Members who come to class at 8:45 am.
