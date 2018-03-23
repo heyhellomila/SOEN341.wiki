@@ -24,4 +24,6 @@
 ### Sprint 4
 * [#13 - Meeting Minutes [March 12th 2018]](https://github.com/milaroisin/SOEN341/wiki/Team-Meeting-Minutes-%5BMarch-12,-2018%5D)
 
+* [#14 - Meeting Minutes [March 16th, 2018]] (https://github.com/milaroisin/SOEN341/wiki/Meeting-Minutes-%5BMarch-16%2C-2018%5D-%28TA-Client-Consultation%29)
+
 * [#15 - Meeting Minutes [March 19th, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2315:-Meeting-Minutes-%5BMarch-19,-2018%5D)
