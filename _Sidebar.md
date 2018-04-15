@@ -2,7 +2,7 @@
 
 [[Home]]
 
-### Velocity and  user stories and non-story tasks
+### Velocity, User Stories & Non-Story Tasks Calculations
 [complete list of user stories and non-story tasks for each iteration ](https://github.com/milaroisin/SOEN341/wiki/Sprint-Velocity-Calculations)
 
 ### Sprint 1
