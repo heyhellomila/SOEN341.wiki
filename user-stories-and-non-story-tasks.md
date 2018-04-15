@@ -68,9 +68,8 @@ _Server integration with more functionalities._
 * Non user story # 28: Set up PHP and SQL file structure (3 points, status=Done)
 
 ### Iteration 3 - Sprint 3:
-***
- Complete server integration and its functionalities (more advanced than in sprint two).
-Duration:2 weeks (14 days), number of stories/tasks: 9, number of points: 21, velocity: 21 points for 14 days, 1 point per day.
+_Complete server integration and its functionalities_.
+**Duration:** 2 weeks (14 days), number of stories/tasks: 9, number of points: 21, velocity: 21 points for 14 days, 1 point per day.
 
 **User stories:** 2 user stories, 5 points 
 * User story # 1: Search Bar on header (3 points, status=Done)
@@ -86,9 +85,8 @@ Duration:2 weeks (14 days), number of stories/tasks: 9, number of points: 21, ve
 * Non user story # 7: display new notifications on the header (2 points, status=Done)
 
 ### Iteration 4 - Sprint 4:
-
-  Fully functioning webpage with server integration and polished final product.
-Duration:2 weeks (14 days), number of stories/tasks: 10, number of points: 27, velocity: 27 points for 14 days, 1 point per day.
+_Fully functioning webpage with server integration and polished final product._
+**Duration**: 2 weeks (14 days), number of stories/tasks: 10, number of points: 27, velocity: 27 points for 14 days, 1 point per day.
 
 **User stories**: 3 user stories, 8 points 
 * User story # 1: change profile picture on profile (2 points, status=Done)
@@ -106,9 +104,8 @@ Duration:2 weeks (14 days), number of stories/tasks: 10, number of points: 27, v
 
 
 ### Iteration 5 - Sprint 5:
-
- testing and review. 
-Duration:  24 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 24 days.
+_ Testing and Review. _
+**Duration :** 24 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 24 days.
 
 **User stories:** 0 user stories, 0 points 
 
