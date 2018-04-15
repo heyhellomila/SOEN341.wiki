@@ -106,7 +106,7 @@ Duration:2 weeks (14 days), number of stories/tasks: 10, number of points: 27, v
 * Non user story # 7: Display number of posts made by user on their profile page  (1 points, status=Done)
 
 
-**Iteration 5 - Sprint 5: **
+**Iteration 5 - Sprint 5:**
 ***
  testing and review. 
 Duration:  24 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 24 days.
