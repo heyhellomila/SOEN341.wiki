@@ -2,7 +2,7 @@ _Meeting held in person._
 
 **Date: 23 March 2018**
 
-**Member(s) Present: ** Paul Micu, Landry Signi, Muhammad Bilal Nasir Yazan Odeh, Patrick Pin, Mila Roisin, Debashish Saha, Michelle Choi.
+**Member(s) Present:** Paul Micu, Landry Signi, Muhammad Bilal Nasir Yazan Odeh, Patrick Pin, Mila Roisin, Debashish Saha, Michelle Choi.
 
 **Member(s) Absent:** None
 
