@@ -39,4 +39,4 @@
 
 * [#18 : Meeting Minutes [April 11, 2018](Briefing on Report and Presentation)](https://github.com/milaroisin/SOEN341/wiki/%2318:-Meeting-Minutes-%5BApril-11,-2018%5D-(Briefing-on-Report-and-Presentation))
 * [#19 : Meeting Minutes [April 14, 2018] (Workshop/Checkin on Team Project Report)](https://github.com/milaroisin/SOEN341/wiki/%2319-:-Meeting-Minutes-%5BApril-14,-2018%5D(Workshop-Check-in-on-Team-Project-Report))
-* [#20 : Meeting Minutes [April 15, 2018]]
+* [#20 : Meeting Minutes [April 15, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2320-:-Meeting-Minutes-%5BApril-15,-2018%5D)
