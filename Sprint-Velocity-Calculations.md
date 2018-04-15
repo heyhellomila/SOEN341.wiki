@@ -3,7 +3,7 @@
 
 Total: 69 stories/tasks, 175 points over 9 weeks, velocity: 175 points for 64 days, 1 story per day.
 
-Iteration 1 - Sprint 1:
+**Iteration 1 - Sprint 1:**
 ***
   Complete server integration and its functionalities
 .Duration:2 weeks (14 days), number of stories/tasks: 14, number of points: 40, velocity: 40 points for 14 days, 2 point per day.
