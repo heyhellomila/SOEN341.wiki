@@ -29,7 +29,7 @@
 
 * [#16 : Meeting Minutes [March 19th, 2018]](https://github.com/milaroisin/SOEN341/wiki/%2315:-Meeting-Minutes-%5BMarch-19,-2018%5D)
 
-* [#17 : Meeting minutes [March 23rd, 2018] (TA Client Consultation)]
+* [#17 : Meeting minutes [March 23rd, 2018] (TA Client Consultation)](https://github.com/milaroisin/SOEN341/wiki/%2317-:-Meeting-minutes-%5BMarch-23rd,-2018%5D-(TA-Client-Consultation))
 
 ### Sprint 5
 
