@@ -9,22 +9,22 @@ Iteration 1 - Sprint 1:
 duration:2 weeks (14 days), number of stories/tasks: 14, number of points: 40, velocity: 40 points for 14 days, 2 point per day.
 
 **User stories:** 1 user story, 4 points 
-User story # 1: Registration Page /Sign up page (4 points, status=Done)
+* User story # 1: Registration Page /Sign up page (4 points, status=Done)
 
 **Non user stories :** 13 Non user stories, 36 points
-Non user story # 1: Added Bootstrap to the Registration form (3 points, status=Done)
-Non user story # 2: Add Missing Collaborators to Project & update student IDs (1 points, status=Done)
-Non user story # 3:  [Code] Footer  (3 points, status=Done)
-Non user story # 4:  UI Interface - Tags  (1 points, status= Removed)
-Non user story # 5: Questions to be shown as posts on the homepage (4 points, status=Done)
-Non user story # 6: [Code] Header (4 points, status=Done)
-Non user story # 7: Tabs below header for querying questions ( popular, new, unanswered) (2 points, status=Done)
-Non user story # 8: Sign in page (3 points, status=Done)
-Non user story # 9: create "contact us" page (3 points, status=Done)
-Non user story # 10: create "Pivacy Policy" page (3 points, status=Done)
-Non user story # 11: Travis CI Integration with Github Repo (5 points, status=Done)
-Non user story # 12: Registration Page /Sign up page (4 points, status=Done)
-Non user story # 13: setup basic file structure and implement bootstrap (2 points, status=Done)
+* Non user story # 1: Added Bootstrap to the Registration form (3 points, status=Done)
+* Non user story # 2: Add Missing Collaborators to Project & update student IDs (1 points, status=Done)
+* Non user story # 3:  [Code] Footer  (3 points, status=Done)
+* Non user story # 4:  UI Interface - Tags  (1 points, status= Removed)
+* Non user story # 5: Questions to be shown as posts on the homepage (4 points, status=Done)
+* Non user story # 6: [Code] Header (4 points, status=Done)
+* Non user story # 7: Tabs below header for querying questions ( popular, new, unanswered) (2 points, status=Done)
+* Non user story # 8: Sign in page (3 points, status=Done)
+* Non user story # 9: create "contact us" page (3 points, status=Done)
+* Non user story # 10: create "Pivacy Policy" page (3 points, status=Done)
+* Non user story # 11: Travis CI Integration with Github Repo (5 points, status=Done)
+* Non user story # 12: Registration Page /Sign up page (4 points, status=Done)
+* Non user story # 13: setup basic file structure and implement bootstrap (2 points, status=Done)
 
 
 **Iteration 2 - Sprint 2:**
