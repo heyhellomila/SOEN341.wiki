@@ -3,8 +3,7 @@
 ### Iteration 1 - Sprint 1: 
 _Complete server integration and its functionalities_
 
-**Duration**: 2 weeks (14 days), number of stories/tasks: 14, number of points: 40, velocity: 40 points for 14 days, 2 point per day.
-
+**Duration**: 2 weeks (14 days), number of stories/tasks: 14, number of points: 40, velocity: 40 points for 14 days.
 **User stories:** 1 user story, 4 points 
 * User story # 1: Registration Page /Sign up page (4 points, status=Done)
 
@@ -27,7 +26,7 @@ _Complete server integration and its functionalities_
 ### Iteration 2 - Sprint 2:
 _Server integration with more functionalities._
 
-**Duration**: 2 weeks (14 days), number of stories/tasks:32 , number of points: 79, velocity: 79 points for 14 days, 5 points per day.
+**Duration**: 2 weeks (14 days), number of stories/tasks:32 , number of points: 79, velocity: 79 points for 14 days.
 
 **User stories:** 4 user stories, 9 points 
 * User story # 1: Redirect to top link (1 point, status=Done)
@@ -67,8 +66,7 @@ _Server integration with more functionalities._
 ### Iteration 3 - Sprint 3:
 _Complete server integration and its functionalities_. 
 
-**Duration:** 2 weeks (14 days), number of stories/tasks: 9, number of points: 21, velocity: 21 points for 14 days, 1 point per day.
-
+**Duration:** 2 weeks (14 days), number of stories/tasks: 9, number of points: 21, velocity: 21 points for 14 days.
 **User stories:** 2 user stories, 5 points 
 * User story # 1: Search Bar on header (3 points, status=Done)
 * User story # 2: clicking on tab menu questions redirects to their proper questions (2 points, status=Done)
@@ -85,8 +83,7 @@ _Complete server integration and its functionalities_.
 ### Iteration 4 - Sprint 4:
 _Fully functioning webpage with server integration and polished final product._
 
-**Duration**: 2 weeks (14 days), number of stories/tasks: 10, number of points: 27, velocity: 27 points for 14 days, 1 point per day.
-
+**Duration**: 2 weeks (14 days), number of stories/tasks: 10, number of points: 27, velocity: 27 points for 14 days.
 **User stories**: 3 user stories, 8 points 
 * User story # 1: change profile picture on profile (2 points, status=Done)
 * User story # 2: change user password in profile page (3 points, status=Done)
@@ -105,7 +102,7 @@ _Fully functioning webpage with server integration and polished final product._
 ### Iteration 5 - Sprint 5:
 _ Testing and Review. _
 
-**Duration :** 24 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 24 days.
+**Duration :** 14 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 14 days.
 
 **User stories:** 0 user stories, 0 points 
 
