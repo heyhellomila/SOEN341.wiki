@@ -2,8 +2,8 @@
 
 [[Home]]
 
-### Sprint Velocity Calculations
-[Detailed Velocity Calculations](https://github.com/milaroisin/SOEN341/wiki/Sprint-Velocity-Calculations)
+### Velocity and  user stories and non-story tasks
+[complete list of user stories and non-story tasks for each iteration ](https://github.com/milaroisin/SOEN341/wiki/Sprint-Velocity-Calculations)
 
 ### Sprint 1
 * [#1 : Meeting Minutes (Introduction to SOEN 341 Project) [January 19, 2018]](https://github.com/milaroisin/SOEN341/wiki/%231-:-Meeting-Minutes-(Introduction-to-SOEN-341-Project)-%5BJanuary-19,-2018%5D)
