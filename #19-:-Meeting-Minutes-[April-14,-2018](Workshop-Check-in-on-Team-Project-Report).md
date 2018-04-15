@@ -14,7 +14,7 @@ Brief check-in on the progress on team report.
 * Editing on Infrastructure was completed to make sure that grammar consistency is present throughout the document.
 * Reformatting Bilal's part on programming naming convention.
 * Linking for each Github file path needed.
-* **Stats Analysis Tool**: procedure required.
+* **Stats Analysis Tool**: procedure required, Bilal suggested PHP MD.
 * Refactoring of code is necessary for consistent naming style conventions.
 
 
