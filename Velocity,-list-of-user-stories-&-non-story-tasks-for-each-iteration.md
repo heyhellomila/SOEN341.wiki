@@ -1,4 +1,4 @@
-**Total:** 69 stories/tasks, 175 points over 9 weeks, velocity: 175 points for 64 days, 2 story per day.
+**Total:**  69 stories/tasks, 175 points over 10 weeks, velocity: 175 points for 10 weeks, Average= 175 stories /5 iterations =  35 stories per iteration.
 
 ### Iteration 1 - Sprint 1: 
 _Complete server integration and its functionalities_
