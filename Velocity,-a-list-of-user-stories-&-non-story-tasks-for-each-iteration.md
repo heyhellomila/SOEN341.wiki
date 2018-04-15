@@ -1,6 +1,3 @@
-# Velocity, a list of user stories & non-story tasks for each iteration
-
-
 **Total:** 69 stories/tasks, 175 points over 9 weeks, velocity: 175 points for 64 days, 2 story per day.
 
 ### Iteration 1 - Sprint 1: 
