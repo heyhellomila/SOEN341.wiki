@@ -68,7 +68,8 @@ _Server integration with more functionalities._
 * Non user story # 28: Set up PHP and SQL file structure (3 points, status=Done)
 
 ### Iteration 3 - Sprint 3:
-_Complete server integration and its functionalities_.
+_Complete server integration and its functionalities_. 
+
 **Duration:** 2 weeks (14 days), number of stories/tasks: 9, number of points: 21, velocity: 21 points for 14 days, 1 point per day.
 
 **User stories:** 2 user stories, 5 points 
@@ -86,6 +87,7 @@ _Complete server integration and its functionalities_.
 
 ### Iteration 4 - Sprint 4:
 _Fully functioning webpage with server integration and polished final product._
+
 **Duration**: 2 weeks (14 days), number of stories/tasks: 10, number of points: 27, velocity: 27 points for 14 days, 1 point per day.
 
 **User stories**: 3 user stories, 8 points 
@@ -105,6 +107,7 @@ _Fully functioning webpage with server integration and polished final product._
 
 ### Iteration 5 - Sprint 5:
 _ Testing and Review. _
+
 **Duration :** 24 days, number of stories/tasks: 4, number of points: 8, velocity: 8 points for 24 days.
 
 **User stories:** 0 user stories, 0 points 
