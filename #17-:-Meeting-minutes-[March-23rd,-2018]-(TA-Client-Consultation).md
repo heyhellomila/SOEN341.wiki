@@ -16,4 +16,4 @@ _Meeting held in person._
 
 * Report document does not need to written in LaTeX - make it in PDF format. No bonus points are given if written in LaTeX.
 
-_Meeting adjourned. _
+_Meeting adjourned._
